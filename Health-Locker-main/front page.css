@@ -1,0 +1,58 @@
+body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    background: url('background.jpg') no-repeat center center fixed;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container {
+    text-align: center;
+    background: rgba(0,0,0,0); /* Optional: for better contrast with background */
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.logo {
+    width: 400px;
+    margin-bottom: 20px;
+}
+
+.buttons {
+    margin-top: 20px;
+}
+
+button {
+    border: none;
+    padding: 15px 30px;
+    font-size: 16px;
+    margin: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.get-started {
+    background-color: blue;
+    color: white;
+}
+
+.get-started:hover {
+    background-color: darkblue;
+}
+
+.know-more {
+    background-color: rgba(255, 255, 255, 0.5);
+    color: black;
+    border: 2px solid white;
+}
+
+.know-more:hover {
+    background-color: white;
+    color: black;
+}

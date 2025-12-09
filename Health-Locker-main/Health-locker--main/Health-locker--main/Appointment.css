@@ -1,0 +1,80 @@
+/* styles.css */
+:root{ 
+    --color: rgb(43, 39, 66); 
+    --seccolor: rgb(250, 250, 250); 
+    --thirdcolor: rgb(46, 66, 120);
+    --fourthcolor: rgb(126, 144, 195); 
+}
+body {
+    font-family: Arial, sans-serif;
+    background-color: var(--fourthcolor);
+    background: linear-gradient(to right, #e2e2e2, #c9d6ff);
+}
+
+.container {
+    max-width: 600px;
+    margin: 40px auto;
+    padding: 20px;
+    background-color: var(--fourthcolor);
+    border-radius: 16px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+/* input[type="text"],
+input[type="email"],
+input[type="date"],
+input[type="time"] { */
+input{
+    width: 95%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+.pika{
+    margin-bottom: 23px;
+}
+input[type="submit"] {
+    background-color: var(--thirdcolor);
+    color:var(--seccolor);
+    border: none;
+    border-radius: 4px;
+    padding: 10px 20px;
+    cursor: pointer;
+    width: 98%;
+}
+
+input[type="submit"]:hover {
+    background-color: var(--color);
+}
+select{
+    width: 50%;
+    display: flex;
+    margin-bottom: 15px;
+}
+label{
+    font-weight: 500;
+    width: 100%;
+    margin-bottom: 1%;
+}
+textarea{
+    width: 100%;
+    margin-bottom: 15px;
+}
+.kl{
+    padding: 2%;
+    width: 40%;
+}
+.lm {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+}
+#generateBtn{
+    background-color: var(--thirdcolor);
+    color: white;
+    /* margin-bottom: 0.5%; */
+}
+h1{
+    text-align: center;
+}

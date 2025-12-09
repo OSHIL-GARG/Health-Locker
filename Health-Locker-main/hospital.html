@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="hospital.css">
+  <title>Dashboard</title>
+</head>
+<body>
+  <header>
+    <div class="nav-container">
+      <img src="logo.png" alt="HEALTH-LOCKER Logo" class="logo">
+      <nav>
+        <ul>
+          <li><a href="#patient-reports">Patient Reports</a></li>
+          <li><a href="#upcoming-appointments">Upcoming Appointments</a></li>
+          <li><a href="#about">About</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  
+  <div class="dashboard">
+    <div class="section dashboard-overview">
+      <h2>Overview</h2>
+      <p>A summary about your reports, appointments, and notifications</p>
+      <ul>
+        <li>Report Upload: 2</li>
+        <li>Notification: 1</li>
+        <li>Appointments: 0</li>
+      </ul>
+    </div>
+    <div class="section patient-reports" id="patient-reports">
+      <h2>Patient Reports</h2>
+      <p>Manage your medical reports and documents</p>
+      <table class="reports-table">
+        <thead>
+          <tr>
+            <th>Patient</th>
+            <th>Date</th>
+            <th>Transaction ID</th>
+            <th>View Report</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Rohan</td>
+            <td>10-08-2024</td>
+            <td>0xf683c36f9de23b398259f239c6b750031ef4bf9642a86cf3c7d5340a3331c63b</td>
+            <td><button class="view-report">View Report</button></td>
+          </tr>
+          <tr>
+            <td>Sourabh</td>
+            <td>09-08-2024</td>
+            <td>0xa3f5c36f9de23b398259f239c6b750031ef4bf9642a86cf3c7d5340a3331c64a</td>
+            <td><button class="view-report">View Report</button></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="section upcoming-appointments" id="upcoming-appointments">
+      <h2>Upcoming Appointments</h2>
+      <p>View and manage your upcoming healthcare appointments</p>
+      <div class="appointment">
+        <span>Health check up</span>
+        <span>31-10-2024</span>
+      </div>
+      <button>Book New Appointment</button>
+    </div>
+  </div>
+</body>
+</html>

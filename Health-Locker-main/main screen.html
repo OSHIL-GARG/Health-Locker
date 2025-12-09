@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Health Locker</title>
+    <style>
+        :root {
+            --primary-color: #007bff;
+            --secondary-color: #f4f4f9;
+            --text-color: #333;
+            --input-border-color: #ccc;
+            --input-focus-border-color: #007bff;
+            --button-bg-color: #28a745;
+            --button-hover-bg-color: #218838;
+            --button-text-color: #fff;
+            --container-bg-color: rgba(255, 255, 255, 0.9);
+            --heading-font: 'Helvetica Neue', sans-serif;
+            --body-font: 'Arial', sans-serif;
+        }
+
+        body {
+            background: url('background.jpg') no-repeat center center fixed;
+            background-size: cover;
+            color: var(--text-color);
+            font-family: var(--body-font);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+
+        .info-container {
+            background-color: var(--container-bg-color);
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+            width: 400px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            backdrop-filter: blur(10px);
+            text-align: center;
+        }
+
+        .info-container h2 {
+            color: var(--primary-color);
+            margin-bottom: 20px;
+            font-family: var(--heading-font);
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        .info-container p {
+            color: var(--text-color);
+            margin-bottom: 30px;
+            font-size: 16px;
+            line-height: 1.5;
+        }
+
+        .button-group {
+            display: flex;
+            justify-content: space-between;
+            width: 100%;
+        }
+
+        .button-group button {
+            width: 48%;
+            padding: 12px;
+            background-color: var(--button-bg-color);
+            border: none;
+            border-radius: 5px;
+            color: var(--button-text-color);
+            font-size: 16px;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+
+        .button-group button:hover {
+            background-color: var(--button-hover-bg-color);
+        }
+
+        .logo {
+            width: 100px;
+            margin-bottom: 20px;
+
+        }
+    </style>
+</head>
+<body>
+    <div class="info-container">
+        
+        <h2>Welcome to Health Locker</h2>
+        <p>we aim to create a centralized web-based platform for managing patient records
+                            and hospital reports. Our team is committed to delivering a user-friendly experience that empowers
+                            patients and healthcare record management system.</p>
+        <div class="button-group">
+            <button onclick="location.href='signin.html'">Sign In</button>
+            <button onclick="location.href='signup.html'">Sign Up</button>
+        </div>
+    </div>
+</body>
+</html>

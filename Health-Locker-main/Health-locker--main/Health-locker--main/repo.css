@@ -1,0 +1,120 @@
+:root{ 
+    --color: rgb(43, 39, 66); 
+    --seccolor: rgb(250, 250, 250); 
+    --thirdcolor: rgb(46, 66, 120);
+    --fourthcolor: rgb(126, 144, 195); 
+}
+body{
+    font-family: Arial, sans-serif;
+    /* background-color: var(--fourthcolor); */
+    background: linear-gradient(to right, #e2e2e2, #c9d6ff);
+}
+.container {
+    max-width: 500px;
+    margin: 40px auto;
+    padding: 20px;
+    background-color: var(--fourthcolor);
+    border-radius: 16px;
+    height: 75vh;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    /* display: flex; */
+}
+.container h1 {
+    text-align: center;
+    color: var(--color);
+}
+.div{
+    /* display: flex; */
+    border: 1px solid var(--thirdcolor);
+    margin: 10px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    text-align: center;
+    justify-items: center;
+    /* box-shadow: 2px rgba(36, 4, 81, 0.3); */
+}
+i{
+    /* color: var(--secondcolor); */
+    object-position: center;
+    /* background-color: white; */
+}
+.lefttop{
+    width: 50%;
+    height: 15vh;
+    margin:12%;
+    padding: 15px;
+    /* border: 1px solid black; */
+    box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+    transform: scale(1, 1);
+    transition: transform 0.5s ease;
+    /* display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    align-items: center;
+     */
+    /* background-color: var(--thirdcolor); */
+}
+.lefttop:hover{
+    
+    transform: scale(1.5, 1.5);
+}
+.righttop{
+    width: 50%;
+    height: 15vh;
+    margin: 12%;
+    padding: 15px;
+    box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+    transform: scale(1, 1);
+    transition: transform 0.5s ease;
+}
+
+.leftbottom{
+    width: 50%;
+    height: 15vh;
+    margin: 12%;
+    padding: 15px;
+    box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+    transform: scale(1, 1);
+    transition: transform 0.5s ease;
+}
+.rightbottom{
+    width: 50%;
+    height: 15vh;
+    margin: 12%;
+    padding: 15px;
+    box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+    transform: scale(1, 1);
+    transition: transform 0.5s ease;
+}
+.righttop:hover{
+    
+    transform: scale(1.5, 1.5);
+}.leftbottom:hover{
+    
+    transform: scale(1.5, 1.5);
+}.rightbottom:hover{
+    
+    transform: scale(1.5, 1.5);
+    z-index: 2;
+}
+h2{
+    text-align: center;
+}
+a{
+    color: var(--seccolor);
+    text-decoration: none;
+}
+@media screen and (max-width:500px) {
+    .div{
+        grid-template-columns: 1fr;
+    }
+    .container{
+        height: auto;
+    }
+}
+.para{
+    margin: auto;
+    width: 98%;
+    color: var(--color);
+    text-align: center;
+}
